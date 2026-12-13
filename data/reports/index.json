@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T16:53:21.512Z",
+  "generatedAt": "2026-12-13T08:09:59.703Z",
   "reports": [
     {
       "id": "be74e938-a184-4276-90fd-c7b2de9172ab",
@@ -28,6 +28,15 @@
       "year": "2026",
       "status": "published",
       "lastUpdated": "2026-11-04T08:45:26.777+00:00"
+    },
+    {
+      "id": "d46474c0-3893-4c59-aec2-077178d2a7ce",
+      "slug": "2026-11",
+      "monthName": "نوفــمبر",
+      "monthNumber": 0,
+      "year": "2026",
+      "status": "published",
+      "lastUpdated": "2026-12-13T08:09:05.703+00:00"
     }
   ]
 }

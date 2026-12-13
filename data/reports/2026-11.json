@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-13T08:09:59.702Z",
+  "report": {
+    "id": "d46474c0-3893-4c59-aec2-077178d2a7ce",
+    "slug": "2026-11",
+    "status": "published",
+    "monthName": "نوفــمبر",
+    "monthNumber": 0,
+    "year": "2026",
+    "totalWords": "خمسة وستون ألفاً وثمانمئة وأربعة وأربعون ريالاً عُمانياً",
+    "initiativesNote": "تركيب فراش مسجد مع الاسفنج - |\n\n  إعادة تدوير البلاستيك: مبادرة بيئية .\n",
+    "lastUpdated": "2026-12-13T08:09:05.703+00:00"
+  },
+  "highlight": {
+    "id": "4ca9375a-495b-4c1a-a8d3-b1f03ccd1c12",
+    "title": "فريق تكافل صحار التطوعي - وفداً من مستشفى سلوى للرعاية الصحية",
+    "text": "​١) استقـبل فريق تكافل صحار التطوعي - وفداً من مستشفى سلوى للرعاية الصحية؛ للاطلاع على جهود الفريق الإنسانية، وبحث آفاق التعاون المشترك في الجوانب التوعوية وخدمة المجتمع.\n\n٢) مشروع مبنى تكافل الوقفي:\nصبّ أعمدة الدور الأول في مبنى تكافل الوقفي بالصويحرة، استمراراً للخطوات الإنشائية للمشروع.\n\n٣) استقبل فريق تكافل صحار الدكتور هلال بن علي المقبالي ومرافقيه من جامعة التقنية والعلوم التطبيقية بصحار؛ حيث اطلعوا خلال الزيارة على أقسام الفريق وأبرز أعماله ومشاريعه، وجرى بحث سبل التعاون المشترك ومناقشة آفاق تعزيز الأثر المجتمعي و العمل التطوعي.\n",
+    "images": [
+      {
+        "id": "33df56ec-fb32-4ddb-addc-895be2d5bfa5",
+        "url": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/highlight/01-1797149291817.jpg",
+        "path": "d46474c0-3893-4c59-aec2-077178d2a7ce/highlight/01-1797149291817.jpg"
+      },
+      {
+        "id": "bcf23422-e07c-4c40-b010-e38d43f0050c",
+        "url": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/highlight/02-1797149292130.jpg",
+        "path": "d46474c0-3893-4c59-aec2-077178d2a7ce/highlight/02-1797149292130.jpg"
+      },
+      {
+        "id": "77f70d71-5a81-48ba-9648-1d5f0356a369",
+        "url": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/highlight/03-1797149292853.jpg",
+        "path": "d46474c0-3893-4c59-aec2-077178d2a7ce/highlight/03-1797149292853.jpg"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "9c0a3c83-05e3-4741-a2c4-80d042b5bab5",
+      "title": "كفــالة الأيتام",
+      "amount": 26540,
+      "countText": "727 يتيم",
+      "detailText": "- كفالة الأيتام\nيهدف برنامج كفالة الأيتام إلى توفير دعم شهري مستمر للأيتام، بما يسهم في تلبية احتياجاتهم الأساسية ومساندتهم في مراحل حياتهم المختلفة.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/01-1797149285514.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/01-1797149285514.jpg",
+      "sortOrder": 0
+    },
+    {
+      "id": "fe4e891d-aedb-42a2-b7c6-304224d9410c",
+      "title": "كفـالة الأسر المعسرة",
+      "amount": 6400,
+      "countText": "202 أسرة",
+      "detailText": "- كفالة أسرة معسرة\nيهدف البرنامج إلى تقديم دعم مالي دوري للأسر المستحقة، بما يساعدها على مواجهة احتياجاتها المعيشية الأساسية وتحسين استقرارها المادي.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/02-1797149286017.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/02-1797149286017.jpg",
+      "sortOrder": 1
+    },
+    {
+      "id": "c398f8dc-ad54-4a3e-aa18-29534ae52a48",
+      "title": "كفالة طالب جامعي",
+      "amount": 1930,
+      "countText": "64 طالباً",
+      "detailText": "يهدف المشروع إلى دعم الطلبة المستحقين ومساندتهم في مواصلة تعليمهم من خلال توفير الاحتياجات التعليمية الأساسية.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/03-1797149286559.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/03-1797149286559.jpg",
+      "sortOrder": 2
+    },
+    {
+      "id": "085e4c9e-ab85-4b26-a575-9c40aff605d9",
+      "title": "المشــاريع الإسكانية",
+      "amount": 4811,
+      "countText": "4 أسر",
+      "detailText": "- المشاريع الإسكانية\nيُعنى البرنامج بتوفير الدعم السكني للأسر المستحقة، من خلال المساهمة في بناء وصيانة وتأهيل المساكن، بما يوفر لهم بيئة سكنية آمنة ومستقرة. ويعمل الفريق حاليًا على تنفيذ منزلين سكنيين؛ هما المنزل رقم (107) في الخويرية والمنزل رقم (108) في مجيس، بالإضافة إلى البدء في مشروع ترميم كامل لأحد البيوت بتكلفة 2,000 ريال، ومشروع صيانة دورة مياه لأحد المساكن بقيمة 150 ريالاً.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/04-1797149287083.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/04-1797149287083.jpg",
+      "sortOrder": 3
+    },
+    {
+      "id": "21a12d6c-a273-4abc-ad30-fe601bef71df",
+      "title": "الإلكترونيـات",
+      "amount": 4075,
+      "countText": "53 أسرة",
+      "detailText": "- الالكترونيات\nيهدف مشروع الإلكترونيات إلى توفير الأجهزة الكهربائية والإلكترونية الأساسية للأسر المستحقة، بما يسهم في تلبية احتياجاتهم المنزلية الضرورية وتحسين ظروفهم المعيشية، والتخفيف من الأعباء المالية عنهم.\n\n* 11 مكيفًا بقيمة 1,675 ريالًا عُمانيًا.\n* 8 ثلاجة بقيمة 1,45 ريالًا عُمانيًا.\n* 11 غسالات بقيمة 815 ريالًا عُمانيًا.\n* 3 طباخات بقيمة 39 ريالًا عُمانيًا",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/05-1797149287607.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/05-1797149287607.jpg",
+      "sortOrder": 4
+    },
+    {
+      "id": "69c0b5e6-de82-4899-a81f-f3fb4ca0ad36",
+      "title": "فك كـربة",
+      "amount": 4274,
+      "countText": "7 حالات",
+      "detailText": "- فك كربة\nيهدف مشروع فك كربة إلى مساعدة الحالات المستحقة التي تواجه مطالبات مالية أو أحكامًا تنفيذية، بما يسهم في إنهاء الكربة المالية وبدء حياة أكثر استقرارًا.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/06-1797149287940.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/06-1797149287940.jpg",
+      "sortOrder": 5
+    },
+    {
+      "id": "8d1e753d-2da2-4b8e-bef5-bfc7aa5d3017",
+      "title": "الصدقـات العامة",
+      "amount": 4497,
+      "countText": "67 أسرة",
+      "detailText": "تُوجّه الصدقات العامة إلى تلبية الاحتياجات العاجلة والمتنوعة للأسر والأفراد المستحقين، وفقًا للحالات التي يتم رصدها ودراستها من قبل الفريق.\n",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/07-1797149288213.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/07-1797149288213.jpg",
+      "sortOrder": 6
+    },
+    {
+      "id": "b3ad76b2-7c1f-49bb-aad5-8ab7a7ff2a76",
+      "title": "التعلــيم",
+      "amount": 680,
+      "countText": "5 طلاب",
+      "detailText": "- التعليم\nيهدف المشروع إلى دعم الطلبة المستحقين ومساندتهم في مواصلة تعليمهم من خلال توفير الاحتياجات التعليمية الأساسية.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/08-1797149288655.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/08-1797149288655.jpg",
+      "sortOrder": 7
+    },
+    {
+      "id": "272e1214-85d6-4e2a-a35b-bda853b2dfaa",
+      "title": "المواد الغذائية",
+      "amount": 6294,
+      "countText": "289 أسرة",
+      "detailText": "- المواد الغذائية\nيهدف المشروع إلى دعم الأمن الغذائي للأسر المستحقة من خلال توفير المواد الغذائية الأساسية التي تساعدها على تلبية احتياجاتها المعيشية.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/09-1797149289179.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/09-1797149289179.jpg",
+      "sortOrder": 8
+    },
+    {
+      "id": "f9f98cbd-ae95-4e43-b2b9-840bb6c6ae40",
+      "title": "اللحوم",
+      "amount": 496,
+      "countText": "44 أسرة",
+      "detailText": "- اللحوم\nيسعى المشروع إلى توفير اللحوم للأسر المستحقة، بما يعزز الأمن الغذائي ويدعم الأسر في تلبية احتياجاتها الغذائية.",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/10-1797149289705.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/10-1797149289705.jpg",
+      "sortOrder": 9
+    },
+    {
+      "id": "2bf45478-8085-4608-a787-878ccbe81852",
+      "title": "الأثاث",
+      "amount": 1197,
+      "countText": "14 أسرة",
+      "detailText": "- الأثاث\nيعمل المشروع على توفير الأثاث الأساسي للأسر المستحقة التي تحتاج إلى تجهيز أو استكمال احتياجات منازلها، بما يوفر لهم متطلبات الحياة اليومية بصورة أفضل.\n",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/11-1797149290035.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/11-1797149290035.jpg",
+      "sortOrder": 10
+    },
+    {
+      "id": "603f5c72-3bda-42ea-81bc-a5d02e34d695",
+      "title": "الصحة",
+      "amount": 1070,
+      "countText": "4 مستفيدين",
+      "detailText": "- الصحة\nيقدم المشروع الدعم للحالات الصحية المستحقة، من خلال المساهمة في توفير الاحتياجات الطبية والعلاجية التي تتطلبها الحالات وفقًا لظروفها.\n",
+      "detailImage": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/categories/12-1797149290284.jpg",
+      "detailImagePath": "d46474c0-3893-4c59-aec2-077178d2a7ce/categories/12-1797149290284.jpg",
+      "sortOrder": 11
+    },
+    {
+      "id": "72334ee8-bbe0-4039-a9f0-813b863564c9",
+      "title": "مبادرات مجتمعية",
+      "amount": 3580,
+      "countText": "مبادرتين",
+      "detailText": "- المبادرات المجتمعية\nيتضمن هذا البند عددًا من المبادرات والبرامج المجتمعية التي ينفذها الفريق بهدف خدمة المجتمع وتعزيز المشاركة والتكافل بين أفراده، وشهد هذا الشهر تنفيذ مبادرة:\n\n* إعادة تدوير البلاستيك: مبادرة بيئية تهدف إلى جمع العبوات البلاستيكية وإعادة تدويرها، ونشر الوعي بأهمية المحافظة على البيئة وتعزيز ممارسات الاستدامة.\n\n*  تركيب فراش مسجد مع الاسفنج",
+      "detailImage": "",
+      "detailImagePath": "",
+      "sortOrder": 12
+    }
+  ],
+  "initiativeImages": [],
+  "partnerSections": [
+    {
+      "id": "a12e523c-a93c-4636-8054-e37331d3cdfe",
+      "subtitle": "شكرا لشركائنا في مبادرة إعادة تدوير البلاستيك",
+      "logos": [
+        {
+          "id": "ae085cdc-56a2-488c-8fcb-a4852ee7ac10",
+          "url": "https://znwszkriocjargompucf.supabase.co/storage/v1/object/public/report-images/d46474c0-3893-4c59-aec2-077178d2a7ce/partners/a12e523c-a93c-4636-8054-e37331d3cdfe/01-1797149294236.png",
+          "path": "d46474c0-3893-4c59-aec2-077178d2a7ce/partners/a12e523c-a93c-4636-8054-e37331d3cdfe/01-1797149294236.png"
+        }
+      ]
+    }
+  ]
+}
